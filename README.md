@@ -17,9 +17,8 @@
 
 ## Запуск
 
-```bash
 pip install -r requirements.txt
 python main.py --file all_day.csv
 
-```markdown
+
 ![MainWindow](MainWindow.png)
